@@ -1,0 +1,5 @@
+# flagging dependencies Unity as "vendored"
+
+Assets/** linguist-vendored
+Assets/Scripts/** linguist-vendored=false
+Assets/Plugins/** linguist-vendored=false
