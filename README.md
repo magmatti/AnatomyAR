@@ -3,6 +3,8 @@
 AnatomyAR is a Unity AR application for exploring anatomical skeleton models through body and hand tracking.
 It is built around AR Foundation, ARKit and a small native [iOS Vision](https://developer.apple.com/documentation/vision) plugin for hand pose detection.
 
+[Watch Anatomy AR Demo](https://www.youtube.com/shorts/mWmK0SWA0Ec)
+
 ## Features
 
 - Body tracking scene follows ARKit human body joints and shows the matching skeleton part.
@@ -14,7 +16,6 @@ It is built around AR Foundation, ARKit and a small native [iOS Vision](https://
 <img width="295" height="639" alt="IMG_5522" src="https://github.com/user-attachments/assets/3f8d061b-0d53-4356-8518-aa91f5cc3085" />
 <img width="295" height="639" alt="IMG_5521" src="https://github.com/user-attachments/assets/808c1a58-bde1-4b93-b4b8-f681c130ff0a" />
 <img width="295" height="639" alt="IMG_5529" src="https://github.com/user-attachments/assets/058b11eb-afa9-46a3-96c6-4fdb85ae5a14" />
-
 
 ## Requirements
 
