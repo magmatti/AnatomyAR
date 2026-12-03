@@ -116,3 +116,9 @@ AGENTS.md
 # Unity simulator temp files
 Assets/XR/Temp/
 Assets/XR/Temp.meta
+
+# macOS specific
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
